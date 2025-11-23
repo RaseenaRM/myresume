@@ -1,0 +1,182 @@
+/* Simple, minimal CSS for resume/bio site
+   Save as css/styles.css
+*/
+
+/* Theme */
+:root{
+  --accent: #2b6ef6;
+  --bg: #f6f8fb;
+  --card: #ffffff;
+  --text: #111827;
+  --muted: #6b7280;
+  --radius: 10px;
+  --maxw: 1100px;
+}
+
+/* Base reset */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.45;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* Container */
+.container{
+  max-width:var(--maxw);
+  margin:0 auto;
+  padding:20px;
+}
+
+/* Header */
+.site-header{
+  background:var(--card);
+  border-bottom:1px solid #e6e9ee;
+  position:sticky;
+  top:0;
+  z-index:20;
+}
+.header-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding:12px 0;
+}
+.logo{
+  color:var(--accent);
+  font-weight:700;
+  text-decoration:none;
+  font-size:18px;
+}
+.nav{display:flex;gap:8px;align-items:center}
+.nav-link{
+  color:var(--muted);
+  text-decoration:none;
+  padding:8px 10px;
+  border-radius:8px;
+  font-weight:600;
+  font-size:14px;
+}
+.nav-link:hover{background:#f0f4ff;color:var(--accent)}
+.nav-link.active{color:var(--accent)}
+
+/* Hero */
+.hero{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+  padding:28px 0;
+  align-items:flex-start;
+}
+.photo-box{
+  width:140px;
+  height:140px;
+  border-radius:12px;
+  overflow:hidden;
+  background:var(--card);
+  border:1px solid #eef2f7;
+  flex-shrink:0;
+}
+.profile-photo, .profile-photo-large{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+.hero-text{max-width:720px}
+h1{margin:0 0 6px;font-size:26px}
+.accent{color:var(--accent);font-weight:700}
+.tagline{color:var(--muted);font-weight:600;margin-bottom:6px}
+.lead{margin:0 0 10px;color:#333}
+
+/* Buttons */
+.btn{
+  display:inline-block;
+  padding:10px 14px;
+  border-radius:8px;
+  background:var(--accent);
+  color:#fff;
+  text-decoration:none;
+  font-weight:700;
+  font-size:14px;
+}
+.btn.ghost{
+  background:transparent;
+  color:var(--accent);
+  border:1px solid rgba(43,110,246,0.12);
+}
+
+/* Sections / cards */
+.section{
+  background:var(--card);
+  border-radius:var(--radius);
+  padding:16px;
+  margin:16px 0;
+  border:1px solid #eef2f7;
+}
+.section-title{margin:0 0 10px;color:var(--accent);font-weight:700}
+
+/* Bio list */
+.bio-list{
+  display:grid;
+  grid-template-columns:150px 1fr;
+  gap:10px 18px;
+  align-items:start;
+}
+.bio-list dt{font-weight:700;color:#374151}
+.bio-list dd{margin:0;color:#333}
+
+/* Resume photo (center) */
+.resume-photo-box{
+  width:160px;
+  height:160px;
+  margin:12px auto;
+  border-radius:12px;
+  overflow:hidden;
+  background:var(--card);
+  border:1px solid #eef2f7;
+}
+
+/* Lists */
+.list{margin:0;padding-left:18px}
+.list li{margin:8px 0;color:#333}
+.muted{color:var(--muted);margin-top:6px}
+
+/* Contact page styles (simple) */
+.contact-card{text-align:center}
+.contact-info-list{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  margin-top:12px;
+}
+.contact-info-item{
+  background:var(--card);
+  padding:12px;
+  border-radius:10px;
+  border:1px solid #eef2f7;
+}
+.contact-info-item h3{margin:0;color:var(--accent);font-weight:700}
+.contact-info-item p{margin:6px 0 0;color:#333}
+
+/* Footer */
+.site-footer{padding:18px 0;text-align:center;color:var(--muted);font-size:13px;margin-top:18px}
+
+/* Responsive layout */
+@media(min-width:860px){
+  .hero{flex-direction:row;align-items:center;gap:22px}
+  .photo-box{width:170px;height:170px;border-radius:12px}
+  .resume-photo-box{width:180px;height:180px}
+  .contact-info-list{flex-direction:row;justify-content:center}
+  .contact-info-item{width:240px}
+}
+@media(max-width:600px){
+  .bio-list{grid-template-columns:1fr;gap:8px 8px}
+  .header-inner{flex-direction:row;gap:8px}
+  .nav{gap:6px}
+}

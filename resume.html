@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Resume</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- jQuery (optional) -->
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Raseena R M</a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Bio</a>
+        <a href="resume.html" class="nav-link active">Resume</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container resume-main">
+    <!-- centered resume photo -->
+    <section class="resume-photo-box" aria-hidden="true">
+      <img src="profile.jpg" alt="Your Photo" class="profile-photo-large" onerror="this.style.opacity=.15">
+    </section>
+
+    <section class="resume-top section">
+      <h1 class="name">Raseena R M</h1>
+      <p class="muted">raseenahaneef2005@gmail.com · +91 9019767523 · Bangalore, India</p>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Education</h2>
+      <ul class="list">
+        <li><strong>B.Tech in Computer Science</strong>, JSS Academy of Technical Education, Bangalore — 2024–Present </li>
+        <li><strong>SSLC</strong>, St. Anne's Girls High School, Mysore — 2021 </li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Skills</h2>
+      <p class="skills">HTML · CSS · JavaScript · C · Python · Git · Java · React</p>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Projects</h2>
+      <ol class="list">
+        <li><strong>Loan Prediction</strong> — Web app that predicts loan defaults with a basic ML model.</li>
+        <li><strong>Foreign student management system</strong> — Web app that monitors international students and helps verify criminal cases of the students.</li>
+      </ol>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Experience / Internships</h2>
+      <ul class="list">
+        <li><strong>Intern</strong>, Torus Solutions — (Jan 2024 — April 2024).</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Achievements</h2>
+      <ul class="list">
+        <li>Participation in hackathons and Projects
+      </ul>
+    </section>
+
+    <p class="download section">
+      <a class="btn" href="resume.pdf" download>Download PDF</a>
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>© <span id="year2"></span> Raseena R M — Resume</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
